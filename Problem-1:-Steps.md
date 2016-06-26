@@ -57,7 +57,7 @@ You should see the total contracts and value in the pivot table now.
 ##### What % of the total contract value has been awarded to the top contractor by that agency till date?
 
 Copy the data part from the pivot table to the new sheet.
-![image](https://cloud.githubusercontent.com/assets/120488/16364295/217f7ae8-3bec-11e6-8d58-f2ba1c4d4882.png)
+![image](https://cloud.githubusercontent.com/assets/120488/16364350/ba644f62-3bed-11e6-844b-f709650bbfaa.png)
 
 Sort the amount column in descending order.
 ![image](https://cloud.githubusercontent.com/assets/120488/16364321/f73fbf9e-3bec-11e6-9cc5-cedb066c02e7.png)
