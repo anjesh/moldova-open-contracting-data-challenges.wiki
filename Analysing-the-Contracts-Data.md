@@ -8,11 +8,15 @@ Go to "amount" column and click "Sort" to list the contracts in descending order
 
 Look for the contractor name in the first column once sorted. 
 
+> Top Contractor: DITA ESTFARM S.R.L.
+
 -------
 
 ##### 2. Which agency procured that particular goods/services from the above contractor?
 
 Look for the procuring agency name in the first column
+
+> Procuring Agency: Agentia Medicamentului şi Dispozitivelor Medicale
 
 -------
 
@@ -35,6 +39,9 @@ After filtering the results, select the filtered results and copy/paste into new
 Write the sum formula in the amount column at the end of the data rows.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364238/ecd89c26-3bea-11e6-8f53-4ac93adc387f.png)
+
+> Total Number of Contracts: 803
+> Total Contracts value:  1,704,959,537.29 
 
 -------
 
