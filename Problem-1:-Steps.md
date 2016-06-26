@@ -59,5 +59,14 @@ You should see the total contracts and value in the pivot table now.
 Copy the data part from the pivot table to the new sheet.
 ![image](https://cloud.githubusercontent.com/assets/120488/16364295/217f7ae8-3bec-11e6-8d58-f2ba1c4d4882.png)
 
+Sort the amount column in descending order.
+![image](https://cloud.githubusercontent.com/assets/120488/16364321/f73fbf9e-3bec-11e6-9cc5-cedb066c02e7.png)
+
+Find the sum of amounts in the amount column.
+![image](https://cloud.githubusercontent.com/assets/120488/16364326/2381b5a8-3bed-11e6-8ca5-0001255cfbad.png)
+
+Find the % of the top contractor
+![image](https://cloud.githubusercontent.com/assets/120488/16364328/4319ca40-3bed-11e6-9d40-dfc7852f06c0.png)
+
 * Find the share of all the contractors for that agency in terms of contract value.
 
