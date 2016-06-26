@@ -18,7 +18,7 @@ Use the following excel data to find the followings
 There are other datasets available which could be linked with the contractors' information from "Courts" and "State Register of Legal Entities"
 
 * State Register of Legal Entities
-The [Government Portal on Open Data](http://date.gov.md/) has companies information in excel format (see [here](http://date.gov.md/ckan/ro/dataset/11736-date-din-registrul-de-stat-al-unitatilor-de-drept-privind-intreprinderile-inregistrate-in-repu/resource/68770138-0b36-4aaf-aa13-183ed81ded17))
+The [Government Portal on Open Data](http://date.gov.md/) has companies information in excel format (see [here](http://date.gov.md/ckan/ro/dataset/11736-date-din-registrul-de-stat-al-unitatilor-de-drept-privind-intreprinderile-inregistrate-in-repu/resource/68770138-0b36-4aaf-aa13-183ed81ded17)). This portal [companii.md](http://companii.md/) has compiled the excel data into searchable format. 
 
 * Portal of National Courts
 The [Portal of National courts](http://instante.justice.md/) has links to various courts portal, which contains the court decisions of different legal entities. All these data from all the portals are extracted and presented in searchable form at https://moldova-opencontracting.herokuapp.com/
