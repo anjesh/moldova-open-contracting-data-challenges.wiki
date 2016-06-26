@@ -31,13 +31,33 @@ After filtering the results, select the filtered results and copy/paste into new
 ![image](https://cloud.githubusercontent.com/assets/120488/16364159/53c88808-3be9-11e6-818e-963669ec273a.png)
 
 Write the sum formula in the amount column at the end of the data rows.
+
 ![image](https://cloud.githubusercontent.com/assets/120488/16364238/ecd89c26-3bea-11e6-8f53-4ac93adc387f.png)
 
-* How many contractors have been awarded by the above agency till date?
+##### How many contractors have been awarded by the above agency till date?
+
+Select all the data rows and click "Pivot table"
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364226/bfd0de14-3bea-11e6-9ec1-5802ae14baf6.png)
 
+Remove all the selected items from the "PivotTable Builder" if any
 
-* What % of the total contract value has been awarded to the top contractor by that agency till date?
+![image](https://cloud.githubusercontent.com/assets/120488/16364277/9fed672e-3beb-11e6-8a60-515c068b90c6.png)
+
+Move "contractor" to the "Row Labels" box and "title" to the "Values" box
+
+![image](https://cloud.githubusercontent.com/assets/120488/16364284/d55004ee-3beb-11e6-83a3-ef98013c0223.png)
+
+Now move "amount" to the "Values" box again.
+
+![image](https://cloud.githubusercontent.com/assets/120488/16364290/00242254-3bec-11e6-9d8b-391cc45bc75b.png)
+
+You should see the total contracts and value in the pivot table now.
+
+##### What % of the total contract value has been awarded to the top contractor by that agency till date?
+
+Copy the data part from the pivot table to the new sheet.
+![image](https://cloud.githubusercontent.com/assets/120488/16364295/217f7ae8-3bec-11e6-8d58-f2ba1c4d4882.png)
+
 * Find the share of all the contractors for that agency in terms of contract value.
 
