@@ -11,7 +11,7 @@ Use the following excel data to find the followings
 5. What % of the total contract value has been awarded to the top contractor by that agency till date?
 6. Find the share of all the contractors for that agency in terms of contract value.
 
-NOTE: To find the above problems, you may use the portal http://opencontracting.date.gov.md/ to find the answers for the first few questions, but later will have to use excel for more detailed analysis. You will be using various functionalities of excel like sort, filter, formula, pivot table in finding the answers to above questions. 
+> NOTE: You may use the portal http://opencontracting.date.gov.md/ to find the answers for the first few questions, but later will have to use excel for more detailed analysis. You will be using various functionalities of excel like sort, filter, formula, pivot table in finding the answers to above questions.
 
 ### Finding linkages with other datasets
 
