@@ -1,7 +1,7 @@
 
 ### Analysing the contracts data
 
-Use the following excel data to find the followings
+Use the following [excel data](https://github.com/anjesh/moldova-open-contracting-data-challenges/raw/master/contracts-raw.xls) to find the followings
 
 1. Find the contractor who has been awarded the highest contract value till date as per data.
 2. Which agency procured that particular goods/services from the above contractor?
