@@ -8,11 +8,13 @@ Go to "amount" column and click "Sort" to list the contracts in descending order
 
 Look for the contractor name in the first column once sorted. 
 
---
+-------
 
 ##### 2. Which agency procured that particular goods/services from the above contractor?
 
 Look for the procuring agency name in the first column
+
+-------
 
 ##### 3. What is the total number and value of contracts that the above agency has awarded till date?
 
@@ -34,6 +36,8 @@ Write the sum formula in the amount column at the end of the data rows.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364238/ecd89c26-3bea-11e6-8f53-4ac93adc387f.png)
 
+-------
+
 ##### 4. How many contractors have been awarded by the above agency till date?
 
 Select all the data rows and click "Pivot table"
@@ -54,6 +58,8 @@ Now move "amount" to the "Values" box again.
 
 You should see the total contracts and value in the pivot table now.
 
+-------
+
 ##### 5. What % of the total contract value has been awarded to the top contractor by that agency till date?
 
 Copy the data part from the pivot table to the new sheet.
@@ -67,6 +73,8 @@ Find the sum of amounts in the amount column.
 
 Find the % of the top contractor
 ![image](https://cloud.githubusercontent.com/assets/120488/16364328/4319ca40-3bed-11e6-9d40-dfc7852f06c0.png)
+
+-------
 
 ##### 6. Find the share of all the contractors for that agency in terms of contract value.
 
