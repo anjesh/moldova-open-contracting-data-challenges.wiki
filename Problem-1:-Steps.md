@@ -34,7 +34,7 @@ Write the sum formula in the amount column at the end of the data rows.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364238/ecd89c26-3bea-11e6-8f53-4ac93adc387f.png)
 
-##### How many contractors have been awarded by the above agency till date?
+##### 4. How many contractors have been awarded by the above agency till date?
 
 Select all the data rows and click "Pivot table"
 
@@ -54,7 +54,7 @@ Now move "amount" to the "Values" box again.
 
 You should see the total contracts and value in the pivot table now.
 
-##### What % of the total contract value has been awarded to the top contractor by that agency till date?
+##### 5. What % of the total contract value has been awarded to the top contractor by that agency till date?
 
 Copy the data part from the pivot table to the new sheet.
 ![image](https://cloud.githubusercontent.com/assets/120488/16364350/ba644f62-3bed-11e6-844b-f709650bbfaa.png)
@@ -68,10 +68,17 @@ Find the sum of amounts in the amount column.
 Find the % of the top contractor
 ![image](https://cloud.githubusercontent.com/assets/120488/16364328/4319ca40-3bed-11e6-9d40-dfc7852f06c0.png)
 
-##### Find the share of all the contractors for that agency in terms of contract value.
+##### 6. Find the share of all the contractors for that agency in terms of contract value.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364340/9137e216-3bed-11e6-9864-11bdb000bf9e.png)
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364341/9e7a41c6-3bed-11e6-9cc2-8c74882483a9.png)
 
+Copy the "contractor" and "amount" columns only in a new sheet.
+
+![image](https://cloud.githubusercontent.com/assets/120488/16364355/e0a2d3ec-3bed-11e6-99d4-ced63141f76e.png)
+
+![image](https://cloud.githubusercontent.com/assets/120488/16364363/06bec13a-3bee-11e6-9dbd-762b765e0543.png)
+
+![image](https://cloud.githubusercontent.com/assets/120488/16364370/19716558-3bee-11e6-9db2-d19a4302c8cf.png)
 
