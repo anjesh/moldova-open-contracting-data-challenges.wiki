@@ -52,7 +52,7 @@ Select all the data rows and click "Pivot table"
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364226/bfd0de14-3bea-11e6-9ec1-5802ae14baf6.png)
 
-Remove all the selected items from the "PivotTable Builder" if any
+Remove all the items from the "PivotTable Builder" boxes if any.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364277/9fed672e-3beb-11e6-8a60-515c068b90c6.png)
 
@@ -64,7 +64,7 @@ Now move "amount" to the "Values" box again.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364290/00242254-3bec-11e6-9d8b-391cc45bc75b.png)
 
-You should see the total contracts and value in the pivot table now.
+Count the unique contractors under the contractors listing in the pivot table result.
 
 > Total number of unique Contracts: 93
 
@@ -84,7 +84,7 @@ Find the sum of amounts in the amount column.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364326/2381b5a8-3bed-11e6-8ca5-0001255cfbad.png)
 
-Find the % of the top contractor
+Find the % of the top contractor by dividing the contractor amount from the total contract amount for that particular agency. 
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364328/4319ca40-3bed-11e6-9d40-dfc7852f06c0.png)
 
@@ -94,15 +94,22 @@ Find the % of the top contractor
 
 ##### 6. Find the share of all the contractors for that agency in terms of contract value.
 
+You may use the formula for calculating percentage for each data rows - this will be time consuming. To drag the formula, you need to use $ to make the absolute reference.
+
 ![image](https://cloud.githubusercontent.com/assets/120488/16364340/9137e216-3bed-11e6-9864-11bdb000bf9e.png)
+
+Now drag the formula, you will see that the % are being calculated for all the data rows. 
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364341/9e7a41c6-3bed-11e6-9cc2-8c74882483a9.png)
 
-Copy the "contractor" and "amount" columns only in a new sheet.
+Copy the "contractor" and "amount" columns only in a new sheet to create the pie chart.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364355/e0a2d3ec-3bed-11e6-99d4-ced63141f76e.png)
 
+Go to "Charts>Pie" and select pie chart.
+
 ![image](https://cloud.githubusercontent.com/assets/120488/16364363/06bec13a-3bee-11e6-9dbd-762b765e0543.png)
 
-![image](https://cloud.githubusercontent.com/assets/120488/16364370/19716558-3bee-11e6-9db2-d19a4302c8cf.png)
+You will see that the pie chart is created for the given set of data, that shows the share of individual contractors over the total contract value. 
 
+![image](https://cloud.githubusercontent.com/assets/120488/16364370/19716558-3bee-11e6-9db2-d19a4302c8cf.png)
