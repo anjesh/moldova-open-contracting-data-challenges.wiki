@@ -1,4 +1,3 @@
-#### Problem 1: The basics
 
 ### Analysing the contracts data
 
