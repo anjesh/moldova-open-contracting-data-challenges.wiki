@@ -20,6 +20,17 @@ Enable filter by clicking "Filter" option
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364110/5009add8-3be8-11e6-8952-1483e05d4fcd.png)
 
+Once the filter option is enabled (once you see the arrow dropdown in the headings), click on that arrow dropdown and search for the agency name. Only the contracts from that agency will be listed. 
+
+![image](https://cloud.githubusercontent.com/assets/120488/16364123/aea8be7e-3be8-11e6-8146-b0fa35d7aab3.png)
+
+After filtering the results, select the filtered results and copy/paste into new sheet.
+
+![image](https://cloud.githubusercontent.com/assets/120488/16364152/2d3f3646-3be9-11e6-9012-dd49f7302b7d.png)
+
+![image](https://cloud.githubusercontent.com/assets/120488/16364159/53c88808-3be9-11e6-818e-963669ec273a.png)
+
+
 
 * How many contractors have been awarded by the above agency till date?
 * What % of the total contract value has been awarded to the top contractor by that agency till date?
