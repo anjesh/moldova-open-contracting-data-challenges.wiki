@@ -41,11 +41,12 @@ Write the sum formula in the amount column at the end of the data rows.
 ![image](https://cloud.githubusercontent.com/assets/120488/16364238/ecd89c26-3bea-11e6-8f53-4ac93adc387f.png)
 
 > Total Number of Contracts: 803
+
 > Total Contracts value:  1,704,959,537.29 
 
 -------
 
-##### 4. How many contractors have been awarded by the above agency till date?
+##### 4. How many unique contractors have been awarded by the above agency till date?
 
 Select all the data rows and click "Pivot table"
 
@@ -65,21 +66,29 @@ Now move "amount" to the "Values" box again.
 
 You should see the total contracts and value in the pivot table now.
 
+> Total number of unique Contracts: 93
+
 -------
 
 ##### 5. What % of the total contract value has been awarded to the top contractor by that agency till date?
 
 Copy the data part from the pivot table to the new sheet.
+
 ![image](https://cloud.githubusercontent.com/assets/120488/16364350/ba644f62-3bed-11e6-844b-f709650bbfaa.png)
 
 Sort the amount column in descending order.
+
 ![image](https://cloud.githubusercontent.com/assets/120488/16364321/f73fbf9e-3bec-11e6-9cc5-cedb066c02e7.png)
 
 Find the sum of amounts in the amount column.
+
 ![image](https://cloud.githubusercontent.com/assets/120488/16364326/2381b5a8-3bed-11e6-8ca5-0001255cfbad.png)
 
 Find the % of the top contractor
+
 ![image](https://cloud.githubusercontent.com/assets/120488/16364328/4319ca40-3bed-11e6-9d40-dfc7852f06c0.png)
+
+> % of total contract value for top Contractor: 51%
 
 -------
 
