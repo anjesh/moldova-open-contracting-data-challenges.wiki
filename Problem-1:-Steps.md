@@ -30,9 +30,14 @@ After filtering the results, select the filtered results and copy/paste into new
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364159/53c88808-3be9-11e6-818e-963669ec273a.png)
 
-
+Write the sum formula in the amount column at the end of the data rows.
+![image](https://cloud.githubusercontent.com/assets/120488/16364238/ecd89c26-3bea-11e6-8f53-4ac93adc387f.png)
 
 * How many contractors have been awarded by the above agency till date?
+
+![image](https://cloud.githubusercontent.com/assets/120488/16364226/bfd0de14-3bea-11e6-9ec1-5802ae14baf6.png)
+
+
 * What % of the total contract value has been awarded to the top contractor by that agency till date?
 * Find the share of all the contractors for that agency in terms of contract value.
 
