@@ -68,5 +68,10 @@ Find the sum of amounts in the amount column.
 Find the % of the top contractor
 ![image](https://cloud.githubusercontent.com/assets/120488/16364328/4319ca40-3bed-11e6-9d40-dfc7852f06c0.png)
 
-* Find the share of all the contractors for that agency in terms of contract value.
+##### Find the share of all the contractors for that agency in terms of contract value.
+
+![image](https://cloud.githubusercontent.com/assets/120488/16364340/9137e216-3bed-11e6-9864-11bdb000bf9e.png)
+
+![image](https://cloud.githubusercontent.com/assets/120488/16364341/9e7a41c6-3bed-11e6-9cc2-8c74882483a9.png)
+
 
