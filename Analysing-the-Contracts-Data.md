@@ -125,3 +125,8 @@ Drag the formula for all the rows to get the contract start years for all the gi
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16372684/8edaa4c2-3c56-11e6-9706-1cf502f3abef.png)
 
+Create Pivot table and add the fields in boxes as shown below.
+
+![image](https://cloud.githubusercontent.com/assets/120488/16373379/99f66d24-3c5a-11e6-901c-79ae0408a10f.png)
+
+Now you may do the sort table for each year and see which is the top contractor in each of those years. 
