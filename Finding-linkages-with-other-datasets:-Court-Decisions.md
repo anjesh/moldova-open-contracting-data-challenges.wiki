@@ -2,7 +2,7 @@
 
 Source: http://instante.justice.md
 
-Search portal: https://moldova-opencontracting.herokuapp.com
+Search portal: https://moldova-opencontracting.herokuapp.com/searchcases
 
 Type the company name in the search box to get the list of all the court decisions for the given name. Since the company names used in the portal have issues with spellings, the results may not be accurate. 
 
