@@ -129,4 +129,4 @@ Create Pivot table and add the fields in boxes as shown below.
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16373379/99f66d24-3c5a-11e6-901c-79ae0408a10f.png)
 
-Now you may do the sort table for each year and see which is the top contractor in each of those years. 
+Now you may sort the tablular data for each year and see which is the top contractor in each of those years. 
