@@ -113,3 +113,15 @@ Go to "Charts>Pie" and select pie chart.
 You will see that the pie chart is created for the given set of data, that shows the share of individual contractors over the total contract value. 
 
 ![image](https://cloud.githubusercontent.com/assets/120488/16364370/19716558-3bee-11e6-9db2-d19a4302c8cf.png)
+
+
+##### 7. Find the top contractors for all the available contract start years for the above agency 
+
+Go to new column say "P" and add the following formula `=LEFT(M2,4)` to extract the year part of the contract start date.
+
+![image](https://cloud.githubusercontent.com/assets/120488/16372647/56dee772-3c56-11e6-8ce7-5fd157a97415.png)
+
+Drag the formula for all the rows to get the contract start years for all the given contracts.
+
+![image](https://cloud.githubusercontent.com/assets/120488/16372684/8edaa4c2-3c56-11e6-9706-1cf502f3abef.png)
+
