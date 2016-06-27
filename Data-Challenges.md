@@ -10,7 +10,7 @@ Use the following [excel data](https://github.com/anjesh/moldova-open-contractin
 5. What % of the total contracts (in terms of value) has been awarded to the top contractor by that agency till date?
 6. Find the share of all the contractors for that agency in terms of contract value.
 7. Find the top contractors for all the available contract start years for the above agency.
-8. Now you may follow the above steps for similar analysis for any given year. 
+* Now you may carry out the above steps for similar analysis for any given year. 
 
 > NOTE: You may use the portal http://opencontracting.date.gov.md/ to find the answers for the first few questions, but later will have to use excel for more detailed analysis. You will be using various functionalities of excel like sort, filter, formula, pivot table in finding the answers to above questions.
 
